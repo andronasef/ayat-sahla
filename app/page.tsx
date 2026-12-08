@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BookOpen, Sparkles } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { SearchBox } from "@/components/search-box";
@@ -40,14 +40,11 @@ export default async function HomePage({ searchParams }: Props) {
       <main>
         <section className="dots border-b border-line">
           <div className="mx-auto max-w-3xl px-4 pt-12 pb-14 text-center">
-            <span className="pill bg-sun-100 text-sun-700 mb-5">
-              <Sparkles className="size-4" /> لخدام مدارس الأحد ولكل اللي بيحب يحفظ
-            </span>
             <h1 className="text-5xl sm:text-6xl font-extrabold mb-4">
-              آيات <span className="text-sky-500">سهلة</span> تتحفظ
+              آيات <span className="text-sky-500">سهلة</span>
             </h1>
             <p className="text-lg text-muted mb-8 leading-relaxed">
-              آيات قصيرة من الكتاب المقدس، ولكل آية تسجيل صوتي يساعدك تحفظها وتحفّظها لولادك.
+              آيات قصيرة من الكتاب المقدس، لخدام مدارس الأحد وكل اللي بيحب يحفظ كلمة ربنا.
             </p>
             <SearchBox initial={q} />
           </div>

@@ -16,7 +16,7 @@ export const PROMOTED_APPS: PromotedApp[] = [
   {
     id: "roi",
     name: "روعي",
-    tagline: "احفظ آياتك، وصلّي لحبايبك، واكتب شكرك كل يوم.",
+    tagline: "احفظ آياتك وصلّي لحبايبك كل يوم.",
     icon: "/apps/roi.png",
     appStoreId: "6839772282",
     playPackage: "com.increasinglabs.roi",
@@ -24,8 +24,9 @@ export const PROMOTED_APPS: PromotedApp[] = [
   {
     id: "tarneemna",
     name: "ترانيمنا",
-    tagline: "دوّر على الترانيم واسمعها ونزّلها من غير نت.",
+    tagline: "دوّر على الترانيم واسمعها ونزّلها.",
     icon: "/apps/tarneemna.png",
+    appStoreId: "6822359804",
     playPackage: "com.increase.tarneemna",
   },
 ];

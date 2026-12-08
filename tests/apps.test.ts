@@ -17,14 +17,14 @@ describe("cross-promotion links", () => {
 
   test("each platform only sees its own store", () => {
     const ios = appsFor("ios");
-    expect(ios.map((a) => a.app.id)).toEqual(["roi"]);
+    expect(ios.map((a) => a.app.id)).toEqual(["roi", "tarneemna"]);
     expect(ios.every((a) => a.links.every((l) => l.store === "app-store"))).toBe(true);
 
     const android = appsFor("android");
     expect(android.map((a) => a.app.id)).toEqual(["roi", "tarneemna"]);
     expect(android.every((a) => a.links.every((l) => l.store === "google-play"))).toBe(true);
 
-    expect(appsFor("desktop")[0].links.length).toBe(2);
+    expect(appsFor("desktop").every((a) => a.links.length === 2)).toBe(true);
   });
 
   test("detects the platform from the user agent", () => {
