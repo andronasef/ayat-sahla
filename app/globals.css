@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Readex Pro", system-ui, sans-serif;
+  --font-display: "Baloo Bhaijaan 2", "Readex Pro", system-ui, sans-serif;
+  --font-verse: "Noto Naskh Arabic", "Readex Pro", serif;
+
+  --color-canvas: #fff8ee;
+  --color-surface: #ffffff;
+  --color-ink: #24304a;
+  --color-muted: #6b6878;
+  --color-line: #f0e4d0;
+
+  --color-sky-50: #eef6ff;
+  --color-sky-100: #d9ebff;
+  --color-sky-500: #2f80d8;
+  --color-sky-600: #2369b8;
+  --color-sky-700: #1d5594;
+
+  --color-sun-100: #fff1c7;
+  --color-sun-300: #ffd768;
+  --color-sun-400: #ffc53d;
+  --color-sun-700: #9a6a00;
+
+  --color-coral-100: #ffe3da;
+  --color-coral-500: #f26b4f;
+  --color-coral-700: #b8442c;
+
+  --color-leaf-100: #dcf3e5;
+  --color-leaf-500: #34a466;
+  --color-leaf-700: #23744a;
+
+  --radius-card: 1.25rem;
+  --shadow-card: 0 1px 0 #f0e4d0, 0 8px 24px -12px rgb(36 48 74 / 0.18);
+  --shadow-pop: 0 3px 0 rgb(36 48 74 / 0.9);
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+    line-height: 1.25;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-sky-500;
+  }
+}
+
+@utility card {
+  @apply bg-surface rounded-(--radius-card) border border-line shadow-(--shadow-card);
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 h-11 font-medium transition
+    active:translate-y-px disabled:opacity-50 disabled:pointer-events-none cursor-pointer select-none;
+}
+@utility btn-primary {
+  @apply btn bg-sky-500 text-white hover:bg-sky-600;
+}
+@utility btn-sun {
+  @apply btn bg-sun-400 text-ink border-2 border-ink shadow-(--shadow-pop) hover:bg-sun-300 active:shadow-none;
+}
+@utility btn-ghost {
+  @apply btn bg-transparent text-ink hover:bg-sky-50;
+}
+@utility btn-danger {
+  @apply btn bg-coral-100 text-coral-700 hover:bg-coral-500 hover:text-white;
+}
+@utility icon-btn {
+  @apply inline-flex items-center justify-center size-10 rounded-full text-muted hover:bg-sky-50 hover:text-sky-600
+    transition cursor-pointer;
+}
+@utility input {
+  @apply w-full rounded-2xl border-2 border-line bg-surface px-4 h-12 text-base text-ink placeholder:text-muted/70
+    focus:border-sky-500 focus:outline-none transition;
+}
+@utility label {
+  @apply block text-sm font-medium text-ink mb-1.5;
+}
+@utility verse-text {
+  @apply font-verse text-ink;
+  line-height: 2.1;
+}
+@utility pill {
+  @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold whitespace-nowrap;
+}
+@utility pill-old {
+  @apply pill bg-sun-100 text-sun-700;
+}
+@utility pill-new {
+  @apply pill bg-sky-100 text-sky-700;
+}
+
+textarea.input {
+  @apply h-auto py-3 leading-8;
+}
+
+/* Soft dotted backdrop for the hero */
+.dots {
+  background-image: radial-gradient(rgb(36 48 74 / 0.08) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}

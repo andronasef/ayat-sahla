@@ -1,0 +1,11 @@
+node_modules
+dist
+.vinext
+.git
+.env*
+!.env.example
+data
+*.db
+*.db-*
+*.log
+tests
