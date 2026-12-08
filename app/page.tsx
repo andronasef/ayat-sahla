@@ -44,7 +44,7 @@ export default async function HomePage({ searchParams }: Props) {
               آيات <span className="text-sky-500">سهلة</span>
             </h1>
             <p className="text-lg text-muted mb-8 leading-relaxed">
-              آيات قصيرة من الكتاب المقدس، لخدام مدارس الأحد وكل اللي بيحب يحفظ كلمة ربنا.
+              آيات قصيرة سهلة الحفظ من الكتاب المقدس، لخدام مدارس الأحد وكل اللي بيحب يحفظ كلمة ربنا.
             </p>
             <SearchBox initial={q} />
           </div>
