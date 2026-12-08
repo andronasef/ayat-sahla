@@ -22,9 +22,9 @@ function StoreButton({ link }: { link: StoreLink }) {
           <path d="M14.5 12 4.6 21.7c.2.4.6.6 1 .4l12.1-6.9z" fill="#f26b4f" />
         </svg>
       )}
-      <span className="flex flex-col leading-none text-start" dir="ltr">
-        <span className="text-[10px] opacity-75">{isApple ? "Download on the" : "GET IT ON"}</span>
-        <span className="text-sm font-semibold">{isApple ? "App Store" : "Google Play"}</span>
+      <span className="flex flex-col leading-tight text-start">
+        <span className="text-[11px] opacity-75">حمّله من على</span>
+        <span className="text-sm font-semibold">{isApple ? "آب ستور" : "جوجل بلاي"}</span>
       </span>
     </a>
   );
